@@ -1,0 +1,226 @@
+.map-four {
+    &-dot {
+        &::before {
+            content: "";
+            position: absolute;
+            width: 70%;
+            height: 70%;
+            inset-block-start: 50%;
+            inset-inline-start: 50%;
+            background-color: rgba(255, 255, 255, 0.471);
+            animation: borderanimate2 2s linear infinite;
+            z-index: -1;
+            border-radius: 50%;
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            width: 90%;
+            height: 90%;
+            inset-block-start: 50%;
+            inset-inline-start: 50%;
+            transform: scale(1.5);
+            border: 1px solid rgba(255, 255, 255, 0.471);
+            animation: borderanimate2 2s linear infinite;
+            border-radius: 50%;
+        }
+    }
+    &-content {
+        max-width: 365px;
+        width: 365px;
+        padding: 35px 25px 32px;
+        position: absolute;
+        inset-block-start: -220px;
+        inset-inline-start: 50%;
+        transform: translateX(-50%);
+        opacity: 0;
+        visibility: hidden;
+        scale: 0;
+        transition: .6s ease-in-out;
+        &::before {
+            content: "";
+            position: absolute;
+            width: 0px;
+            height: 0px;
+            inset-inline-start: 50%;
+            inset-block-end: -20px;
+            transform: translateX(-50%);
+            border-style: solid;
+            border-width: 20px 10px 0 10px;
+            border-color: hsl(var(--white)) transparent transparent transparent;
+        }
+    }
+    &-item {
+        &.one {
+            position: absolute;
+            inset-block-start: 50px;
+            inset-inline-start: 590px;
+            @include xxl-screen {
+                inset-inline-start: 450px;
+            }
+            @include xl-screen {
+                inset-inline-start: 380px;
+            }
+            @include lg-screen {
+                inset-inline-start: 306px;
+                inset-block-start: 33px;
+            }
+            @include md-screen {
+                inset-inline-start: 235px;
+                inset-block-start: 25px;
+            }
+            @include sm-screen {
+                inset-inline-start: 175px;
+                inset-block-start: 15px;
+            }
+            @include msm-screen {
+                inset-inline-start: 120px;
+                inset-block-start: 8px;
+            }
+        }
+        &.two {
+            position: absolute;
+            inset-block-start: 90px;
+            inset-inline-end: 550px;
+            @include xl-screen {
+                inset-inline-end: 490px;
+            }
+            @include lg-screen {
+                inset-inline-end: 410px;
+            }
+            @include md-screen {
+                inset-inline-end: 326px;
+                inset-block-start: 60px;
+            }
+            @include sm-screen {
+                inset-inline-end: 225px;
+                inset-block-start: 40px;
+            }
+            @include msm-screen {
+                inset-inline-end: 150px;
+                inset-block-start: 29px;
+            }
+        }
+        &.three {
+            position: absolute;
+            inset-block-start: 50%;
+            inset-inline-start: 330px;
+            transform: translateY(-50%);
+            @include xxl-screen {
+                inset-inline-start: 230px;
+            }
+            @include lg-screen {
+                inset-inline-start: 165px;
+            }
+            @include md-screen {
+                inset-inline-start: 130px;
+            }
+            @include sm-screen {
+                inset-inline-start: 90px;
+            }
+            @include msm-screen {
+                inset-inline-start: 65px;
+            }
+        }
+        &.four {
+            position: absolute;
+            inset-block-end: 200px;
+            inset-inline-start: 585px;
+            @include xxl-screen {
+                inset-inline-start: 460px;
+            }
+            @include xl-screen {
+                inset-inline-start: 390px;
+                inset-block-end: 160px;
+            }
+            @include lg-screen {
+                inset-inline-start: 325px;
+                inset-block-end: 130px;
+            }
+            @include md-screen {
+                inset-inline-start: 241px;
+                inset-block-end: 95px;
+            }
+            @include sm-screen {
+                inset-inline-start: 176px;
+                inset-block-end: 70px;
+            }
+            @include msm-screen {
+                inset-inline-start: 125px;
+                inset-block-end: 43px;
+            }
+        }
+        &.five {
+            position: absolute;
+            inset-block-start: 50%;
+            inset-inline-start: 53%;
+            transform: translate(-50%, -50%);
+            @include md-screen {
+                inset-block-start: 57%;
+                inset-inline-start: 53%;
+            }
+        }
+        &.six {
+            position: absolute;
+            inset-block-start: 57%;
+            inset-inline-end: 173px;
+            transform: translateY(-50%);
+            @include xxl-screen {
+                inset-inline-end: 50px;
+            }
+            @include lg-screen {
+                inset-inline-end: 32px;
+            }
+            @include msm-screen {
+                inset-inline-end: 25px;
+                inset-block-start: 50%;
+            }
+        }
+        &.seven {
+            position: absolute;
+            inset-block-end: 110px;
+            inset-inline-end: 453px;
+            @include xxl-screen {
+                inset-inline-end: 320px;
+            }
+            @include xl-screen {
+                inset-inline-end: 260px;
+                inset-block-end: 80px;
+            }
+            @include lg-screen {
+                inset-inline-end: 212px;
+                inset-block-end: 62px;
+            }
+            @include md-screen {
+                inset-inline-end: 160px;
+                inset-block-end: 44px;
+            }
+            @include sm-screen {
+                inset-inline-end: 120px;
+                inset-block-end: 30px;
+            }
+            @include msm-screen {
+                inset-inline-end: 80px;
+                inset-block-end: 18px;
+            }
+        }
+        &:hover {
+            & .map-four-content {
+                visibility: visible;
+                opacity: 1;
+                scale: 1;
+            }
+        }
+        &.active {
+            & .map-four-content {
+                visibility: visible;
+                opacity: 1;
+                scale: 1;
+            }
+        }
+    }
+}
+
+
+
+

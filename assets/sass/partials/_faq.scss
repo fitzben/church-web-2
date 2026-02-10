@@ -1,0 +1,85 @@
+.faq-two {
+    &-thumb {
+        @include lg-screen {
+            margin-block-end: 30px;
+        }
+    }
+    &-left {
+        @include lg-screen {
+            margin-block-end: 50px;
+        }
+    }
+    &-wrapper {
+        @include lg-screen {
+            margin-inline-start: 0;
+        }
+    }
+	&-accordion-item {
+        background: hsl(var(--white));
+        box-shadow: 0 10px 40px 0 rgba(29, 31, 21, 0.1);
+        padding-inline: 0 0;
+        margin-bottom: 18px;
+        border-radius: 30px !important;
+        padding-block: 2px;
+        border: none !important;
+	}
+	&-accordion-button {
+        font-size: 20px;
+        font-weight: 600;
+        font-family: var(--body-font);
+        background: transparent !important;
+        padding-left: 0;
+        padding-right: 0;
+        border-radius: 30px 30px 0 0 !important;
+        padding-inline: 30px 23px;
+        border-bottom: 1px solid transparent !important;
+        padding-block: 16px;
+		&::after {
+            width: 30px;
+            height: 30px;
+            margin-left: auto;
+            content: "+";
+            transition: var(--bs-accordion-btn-icon-transition);
+            font-size: 20px;
+            background-image: none;
+            font-weight: 400;
+            transition: 0.4s;
+            position: absolute;
+            right: 10px;
+            top: 14px;
+            display: inline-flex !important;
+            justify-content: center;
+            align-items: center;
+            background: hsl(var(--white));
+            border: 1px solid rgba(4, 27, 52, 0.1);
+            border-radius: 50%;
+		}
+		&:not(.collapsed) {
+            color: var(--main-600);
+            background: transparent !important;
+            box-shadow: none !important;
+            margin-block-start: -2px;
+            border-bottom: 1px solid rgba(102, 102, 102, 0.15) !important;
+			&::after {
+				background-image: none;
+				content: "-";
+                background: var(--main-600);
+				transform: none;
+				transition: .4s;
+                color: hsl(var(--white));
+			}
+		}
+		&:focus {
+			box-shadow: none !important;
+			border: none;
+		}
+	}
+	&-accordion-body {
+        padding-inline: 30px 23px;
+        padding-block: 26px 30px;
+        & p {
+            font-size: 14px;
+            color: #666;
+        }
+	}
+}

@@ -1,0 +1,43 @@
+.counter-three {
+    &-area {
+        background: #0D1A26;
+    }
+}
+
+
+.counter-four {
+    &-area {
+        margin-block-start: -120px;
+        @include md-screen {
+           margin-block-start: -60px;
+        }
+        & .counter-three-title {
+            @include md-screen {
+                font-size: 3rem;
+            }
+        }
+    }
+    &-bg {
+        @include lg-screen {
+            padding-inline: var(--size-10);
+        }
+        @include md-screen {
+            padding-inline: var(--size-10);
+            padding-block: 30px 10px;
+        }
+        @include msm-screen {
+            padding-inline: var(--size-4);
+        }
+    }
+    &-wrapper {
+        @include sm-screen {
+            flex-wrap: wrap;
+        }
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 2.375rem;
+        }
+    }
+}
+

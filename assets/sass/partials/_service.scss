@@ -1,0 +1,414 @@
+.service {
+    &-area {
+        background: #F8F1E6;
+        padding-block-end: 190px;
+        @include md-screen {
+            padding-block-end: 130px;
+        }
+    }
+    &-wrapper {
+        background: #F8F1E6;
+        @include md-screen {
+            row-gap: 30px
+        }
+    }
+    &-number h4 {
+        @include lg-screen {
+            font-size: 4.25rem;
+        }
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 2.5rem;
+        }
+    }
+    &-paragraph {
+        max-width: 391px;
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+.service-two {
+    &-area {
+        background: #f8f1e6;
+    }
+    &-wrapper {
+        background: hsl(var(--white));
+        padding: 10px;
+    }
+    &-content {
+        padding: 0 20px 30px;
+        @include md-screen {
+            padding: 0 10px 30px;
+        }
+    }
+    &-arrow {
+        & button {  
+            color: hsl(var(--white));
+            position: absolute;
+            top: 50%;
+            inset-inline-start: 14px;
+            transform: translateY(-50%);
+            &.slider-next {
+                inset-inline-start: auto;
+                inset-inline-end: 14px;
+            }
+        }
+    }
+    &-dot {
+        inset-block-start: 40%;
+        inset-inline-start: 50%;
+        transform: translate(-50%, -50%);
+        & .swiper-pagination-bullet {
+             width: 8px;
+             height: 8px;
+             background: hsl(var(--white));
+             opacity: 1;
+             transition: 0.4s;
+             border-radius: 50%;
+             margin: 0 7px 0;
+             position: relative;
+             &::before {
+                content: "";
+                position: absolute;
+                width: 16px;
+                height: 16px;
+                inset-block-start: 50%;
+                inset-inline-start: 50%;
+                transform: translate(-50%, -50%);
+                background: rgba(255, 255, 255, 0.30);
+                border-radius: 50%;
+                z-index: -1;
+                opacity: 0;
+                visibility: hidden;
+                transition: 0.4s;
+            }
+            &.swiper-pagination-bullet-active {
+                &::before {
+                    opacity: 1 !important;
+                    visibility: visible !important;
+                } 
+            }
+             & button {
+                  display: none !important;
+             }
+        }
+    }
+}
+
+
+
+
+.service-three {
+    &-area {
+        background: #F8F1E6;
+    }
+    &-content {
+        padding: 16px 20px 40px 30px;
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 2.125rem;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+.service-four {
+    &-area {
+        background: #f8f1e6;
+        & .section {
+            &-wrapper-second {
+                @include sm-screen {
+                    margin-block-end: 0;
+                }    
+            }
+            &-title {
+                @include sm-screen {
+                    margin-block-end: 0;
+                }      
+            }
+        }
+        & .tw-hover-btn-wrapper {
+            @include sm-screen {
+                margin-block-end: 40px;
+            }
+        }
+    }
+     &-list-thumb {
+        &-wrap{
+            width: 808px;
+            height: 575px;
+            margin-left: 0;
+            transform: scale(1);
+            @include xl-screen {
+                width: 700px;
+            }
+            @include lg-screen {
+                width: 100%;
+            }
+        }
+        &-1,
+        &-2,
+        &-3,
+        &-4{
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 100%;
+           object-fit: cover;
+           visibility: hidden;
+           position: absolute;
+           border-radius: 20px;
+           transition: .3s ease-in;
+        }
+      }
+      &-list{
+        &-wrap {
+            @include lg-screen {
+                margin-block-end: 60px;
+            }
+        }
+        &-item {
+            padding: 0 0 20px;
+            border-bottom: 1px solid rgba(0, 0, 0, .08);
+            @include xl-screen {
+                flex-wrap: wrap;
+            }
+            &::before {
+                content: "";
+                position: absolute;
+                width: 0;
+                height: 1px;
+                inset-block-end: 0;
+                inset-inline-start: 0;
+                background: var(--main-600);
+                transition: .5s ease-in-out;
+            }
+            &:last-child {
+                margin-bottom: 0;
+            }
+            &.active {
+                &::before {
+                    width: 100%;
+                }
+                & .service-four-list {
+                    &-subtitle {
+                        -webkit-text-fill-color: var(--main-600);
+                    }
+                    &-title a {
+                        color: var(--main-600);
+                    }
+                }
+            }
+        }
+        &-subtitle {
+            & span {
+                -webkit-text-fill-color: hsl(var(--heading-color));
+                -webkit-text-stroke: transparent;
+            }
+
+        }
+    }
+    &-list-title {
+        @include xl-screen {
+            width: 260px;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+ #service-four-thumb{
+     &.service-four-list-thumb-1{
+         & .service-four-list-thumb-1{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+     &.service-four-list-thumb-2{
+         & .service-four-list-thumb-2{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+     &.service-four-list-thumb-3{
+         & .service-four-list-thumb-3{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+     &.service-four-list-thumb-4{
+         & .service-four-list-thumb-4{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+     &.service-four-list-thumb-5{
+         & .service-four-list-thumb-5{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+     &.service-four-list-thumb-6{
+         & .service-four-list-thumb-6{
+             opacity: 1;
+             visibility: visible;
+         }
+     }
+ }
+
+
+
+
+
+
+
+.service-ip {
+    &-area {
+        background: #f8f1e6;
+    }
+}
+
+
+
+.sermons-details {
+    &-area {
+        background: #F8F1E6;
+    }
+    &-nice-select {
+        background: #edeff2 !important;
+        border: transparent;
+        width: 152px;
+        &::after {
+            width: 8px;
+            height: 8px;
+            right: 55px;
+            margin-top: -4px;
+        }
+    }
+    &-form {
+        height: 50px !important;
+        width: 8.75rem;
+        margin-inline-start: auto;
+    }
+    &-video {
+        &-wrapper {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            &  video {
+                width: 100%;
+                height: 700px;
+                @include xl-screen {
+                    height: 585px;
+                }
+                @include lg-screen {
+                    height: 490px;
+                }
+                @include md-screen {
+                    height: 360px;
+                }
+                @include sm-screen {
+                    height: 270px;
+                }
+                @include msm-screen {
+                    height: 210px;
+                }
+                @include xsm-screen {
+                    height: 180px;
+                }
+            }
+        }
+        &-poster {
+            position: absolute;
+            inset-block-start: 0;
+            inset-inline-start: 0;
+            width: 100%;
+            height: 100%;
+            background:#000;
+            z-index: 99;
+            cursor: pointer;
+            & img {
+                transition:all .3s ease;
+                -moz-transition:all .3s ease;
+                -webkit-transition:all .3s ease;
+            }
+            &:hover {
+                & img {
+                    opacity: 0.8;
+                }
+            }
+        }
+    }
+    &-play-icon {
+        display: block;
+        text-align: center;
+        line-height: 70px;
+        width:60px;
+        height:60px;
+        border-radius: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform:translate(-50%, -50%);
+        -moz-transform:translate(-50%, -50%);
+        -webkit-transform:translate(-50%, -50%);
+        & svg {
+            fill:#fff;
+        }
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 4rem;
+        }
+        @include md-screen {
+            font-size: 3rem;
+        }
+    }
+    &-subtitle {
+        @include xl-screen {
+            font-size: 50px;
+        }
+        @include lg-screen {
+            font-size: 43px;
+        }
+    }
+    &-comment {
+        @include md-screen {
+            margin-block-start: 30px;
+        }
+    }
+}
+
+
+
+
+.ministry-details {
+    &-comment-paragraph {
+        @include xl-screen {
+            max-width: 100%;
+            width: 100%;
+        }
+    }
+}

@@ -1,0 +1,372 @@
+.banner {
+    &-area {
+        padding-block: 320px 220px;
+        @include lg-screen {
+            padding-block: 200px 120px;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            inset-block-start: 0;
+            inset-inline-start: 0;
+            background: rgba(13, 26, 38, 0.7);
+            z-index: -1;
+        }
+    }
+    &-subtitle {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 40px;
+        padding: 7px 29px 7px 35px;
+        display: inline-block;
+        & span {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            inset-block-start: 50%;
+            inset-inline-start: 16px;
+            transform: translateY(-50%);
+            background: var(--main-600);
+            border-radius: 50%;
+            &::before {
+                position: absolute;
+                content: "";
+                left: 50%;
+                top: 50%;
+                width: 70%;
+                height: 70%;
+                background-color: rgba(237, 90, 47, 0.471);
+                animation: borderanimate2 2s linear infinite;
+                z-index: -1;
+                border-radius: 50%;
+            }
+            &::after {
+                position: absolute;
+                content: "";
+                left: 50%;
+                top: 50%;
+                width: 90%;
+                height: 90%;
+                transform: scale(1.5);
+                border: 1px solid rgba(237, 90, 47, 0.471);
+                animation: borderanimate2 2s linear infinite;
+                border-radius: 50%;
+            }
+        }
+    }
+    &-title {
+        line-height: 100%;
+        @include xxl-screen {
+            font-size: 13.5rem;
+        }
+        @include lg-screen {
+            font-size: 11rem;
+        }
+        @include md-screen {
+            font-size: 7rem;
+        }
+        @include msm-screen {
+            font-size: 5rem;
+        }
+        & span {
+            margin-inline-start: 208px;
+            @include lg-screen {
+                margin-inline-start: 108px;
+            }
+            @include md-screen {
+                margin-inline-start: 0;
+            }
+        }
+    }
+    &-content {
+        max-width: 537px;
+        width: 100%;
+        @include lg-screen {
+            max-width: 448px;
+            margin-block-start: 0;
+        }
+        @include md-screen {
+            max-width: 380px;
+            margin-block-start: -70px;
+        }
+        @include sm-screen {
+            position: static !important;
+            margin-block-start: 20px;
+        }
+        & p {
+            @include md-screen {
+                font-size: 1rem;
+                margin-inline-end: 5px;
+            }
+        }
+    }
+
+}
+
+
+
+
+.banner-two {
+    &-area {
+        padding-block: 440px 100px;
+        @include xl-screen {
+            padding-block: 240px 100px;
+        }
+        @include lg-screen {
+            padding-block: 200px 100px;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            inset-block-start: 0;
+            inset-inline-start: 0;
+            background: rgba(13, 26, 38, 0.7);
+            z-index: -1;
+        }
+    }
+    &-title {
+        font-size: 160px;
+        line-height: 106%;
+        @include xxxxl-screen {
+            font-size: 154px;
+        }
+        @include xxl-screen {
+            font-size: 134px;
+        }
+        @include xl-screen {
+            font-size: 110px;
+        }
+        @include lg-screen {
+            font-size: 120px;
+        }
+        @include md-screen {
+            font-size: 90px;
+        }
+        @include msm-screen {
+            font-size: 67px;
+        }
+        @include xsm-screen {
+            font-size: 59px;
+        }
+    }
+    &-content {
+        margin-inline-start: auto;
+        margin-block-end: 32px;
+        @include xl-screen {
+            margin-inline-start: 0;
+            margin-block-end: 0;
+            margin-block-start: 16px;
+        }
+    }
+}
+
+
+
+
+
+.banner-three {
+    &-area {
+        background: #0D1A26;
+        padding-block: 260px 70px;
+        border-bottom-left-radius: 50px;
+        border-bottom-right-radius: 50px;
+        @include msm-screen {
+            padding-block: 190px 70px;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            width: 550px;
+            height: 550px;
+            inset-block-end: 100px;
+            inset-inline-start: 50%;
+            transform: translateX(-50%);
+            border-radius: 100%;
+            background: #9b3728;
+            filter: blur(280px);
+            z-index: -1;
+        }
+    }
+    &-content {
+        padding-block-end: 190px;
+        @include msm-screen {
+            padding-block-end: 90px;
+        }
+    }
+    &-title {
+        line-height: 106%;
+        margin-block-end: 14px;
+        @include lg-screen {
+            font-size: 9rem;
+        }
+        @include md-screen {
+            font-size: 6rem;
+        }
+        @include sm-screen {
+            font-size: 5rem;
+        }
+        @include msm-screen {
+            font-size: 4rem;
+        }
+    }
+    &-paragraph {
+        max-width: 700px;
+        margin: auto;
+        line-height: 178%;
+    }
+    &-wrap {
+        @include md-screen {
+            margin-block-end: 30px;
+        }
+        @include xsm-screen {
+            gap: var(--size-10);
+        }
+    }
+    &-button-wrap {
+        @include md-screen {
+            justify-content: start !important;
+        }
+        @include msm-screen {
+            justify-content: center !important;
+        }
+    }
+    &-shape {
+        &-1 {
+            inset-block-start: 252px;
+            inset-inline-start: 220px;
+            animation: moving 8s linear infinite;
+            @include xxxxxl-screen {
+                inset-inline-start: 160px;
+            }
+            @include xl-screen {
+                inset-block-start: 180px;
+            }
+            @include msm-screen {
+                display: none;
+            }
+        }
+        &-2 {
+            inset-block-start: 252px;
+            inset-inline-end: 220px;
+            animation: bounce-x 3.5s infinite;
+            @include xxxxxl-screen {
+                inset-inline-end: 140px;
+            }
+            @include xl-screen {
+                inset-block-start: 120px;
+            }
+            @include msm-screen {
+                display: none;
+            }
+        }
+        &-3 {
+            inset-block-end: 280px;
+            inset-inline-start: 340px;
+            animation: bounce-x 5s infinite;
+            @include xxxxxl-screen {
+                inset-inline-start: 240px;
+            }
+            @include xl-screen {
+                inset-inline-start: 90px;
+            }
+            @include lg-screen {
+                inset-inline-start: 30px;
+                inset-block-end: 220px;
+            }
+            @include msm-screen {
+                display: none;
+            }
+        }
+        &-4 {
+            inset-block-end: 280px;
+            inset-inline-end: 340px;
+            animation: bounce-y 4s forwards infinite alternate;
+            @include xxxxxl-screen {
+                inset-inline-end: 220px;
+            }
+            @include xl-screen {
+                inset-inline-end: 100px;
+            }
+            @include lg-screen {
+                inset-inline-end: 60px;
+                inset-block-end: 180px;
+            }
+            @include msm-screen {
+                display: none;
+            }
+        }
+    }
+}
+
+
+
+
+.banner-four {
+    &-area {
+        padding-block: 240px 140px;
+        @include md-screen {
+            padding-block: 200px 60px;
+        }
+        @include msm-screen {
+            padding-block: 190px 70px;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            inset-block-start: 0;
+            inset-inline-start: 0;
+            background: rgba(13, 26, 38, 0.4);
+            z-index: -1;
+        }
+    }
+    &-content {
+        margin-block-end: var(--size-6);
+    }
+    &-title {
+        line-height: 106%;
+        @include xl-screen {
+            font-size: 8rem;
+        }
+        @include md-screen {
+            font-size: 6rem;
+        }
+        @include msm-screen {
+            font-size: 4rem;
+        }
+    }
+    &-counter {
+        @include lg-screen {
+            margin-block-start: 0;
+        }
+    }
+    &-bottom {
+        @include lg-screen {
+            width: 500px;
+        }
+    }
+}
+
+
+.contact-three-button  {
+    .tw-hover-btn  {
+        transition: all .4s ease-in-out;
+         &:hover {
+            background-color: #0D1A26 !important;
+       }
+    }
+    .tw-hover-btn-circle-dot   {
+         display: none !important;
+        &::before {
+            display: none !important;
+        }
+
+        &::after {
+            display: none !important;
+        }
+    }
+}

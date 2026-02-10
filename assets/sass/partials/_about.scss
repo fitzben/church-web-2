@@ -1,0 +1,269 @@
+.about {
+    &-area {
+        background: #f8f1e6;
+        & .section-subtitle {
+            border: 1px solid rgba(4, 27, 52, 0.1);
+        }
+
+    }
+    &-wrapper {
+        @include md-screen {
+            flex-wrap: wrap;
+            gap: var(--size-10);
+        }
+
+    }
+    &-paragraph {
+        max-width: 670px;
+    }
+    &-thumb {
+        &-1 {
+            margin-block-start: -280px;
+            @include lg-screen {
+                margin-block-start: 0;
+            }
+            @include md-screen {
+                width: 100%;
+            }
+            & img {
+                @include md-screen {
+                    width: 100%;
+                }  
+            }
+        }
+        &-2 {
+            margin-block-start: -100px;
+            @include xxl-screen {
+                margin-block-start: -10px;
+            }
+            @include md-screen {
+                width: 100%;
+            }
+            & img {
+                @include md-screen {
+                    width: 100%;
+                }
+            }
+            
+        }
+    }
+    &-shape {
+        &-1 {
+            inset-block-start: 19%;
+            inset-inline-end: 12%;
+            animation: bounce-y 4s forwards infinite alternate;
+            @include xxl-screen {
+                inset-inline-end: 3%;
+                inset-block-start: 10%;
+            }
+            @include md-screen {
+                display: none;
+            }
+        }
+        &-2 {
+            inset-block-end: 14%;
+            inset-inline-start: 36%;
+            animation: moving 8s linear infinite;
+            @include xxl-screen {
+                inset-block-end: 7%;
+            }
+            @include md-screen {
+                display: none;
+            }
+        }
+    }
+}
+
+
+
+
+
+.about-two {
+    &-area {
+        & .about-two-title {
+            @include xl-screen {
+                font-size: 4.2rem;
+            }
+            @include md-screen {
+                font-size: 3.7rem;
+            }
+            @include sm-screen {
+                font-size: 3rem;
+            }
+        }
+    }
+    &-shape {
+        &-1 {
+            inset-inline-start: 90px;
+            inset-block-start: 225px;
+            animation: bounce-y 6s forwards infinite alternate;
+            @include xxxxxl-screen {
+                inset-inline-start: 40px;
+            }
+            @include xxxxl-screen {
+                inset-inline-start: 10px;
+            }
+            @include xxl-screen {
+               display: none;
+            }
+        }
+        &-2 {
+            inset-inline-end: 100px;
+            inset-block-start: 225px;
+            animation: bounce-y 4s forwards infinite alternate;
+            @include xxxxxl-screen {
+                inset-inline-end: 50px;
+            }
+            @include xxxxl-screen {
+               inset-inline-end: 30px;
+            }
+            @include xxl-screen {
+               display: none;
+            }
+
+        }
+        &-3 {
+            inset-inline-start: 125px;
+            inset-block-end: 125px;
+            animation: bounce-x 3.5s infinite;
+            @include xxl-screen {
+                inset-inline-start: 25px;
+            }
+
+        }
+        &-4 {
+            inset-block-end: 178px;
+            inset-inline-end: 140px;
+            animation: moving 8s linear infinite;
+            @include xxl-screen {
+                inset-inline-end: 40px;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+.about-three {
+    &-wrapper {
+        @include md-screen {
+             margin-inline-start: 0;
+        }
+    }
+    &-paragraph {
+        max-width: 675px;
+    }
+    &-thumb {
+        &-1 {
+            inset-block-end: 100px;
+            @include xxxxxl-screen {
+                inset-inline-start: -70px !important;
+            }
+            @include xxxxl-screen {
+                inset-inline-start: -120px !important;
+            }
+            @include xxl-screen {
+                inset-inline-start: 0 !important;
+                position: static !important;
+            }
+            @include lg-screen {
+                max-width: 500px;
+                width: 100%;
+            }
+            @include sm-screen {
+                margin-block-end: 30px;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+        &-2 {
+            inset-block-end: 225px;
+            inset-inline-end: 126px;
+            @include xxxxxl-screen {
+                inset-inline-end: 80px !important;
+            }
+            @include xxxxl-screen {
+                inset-inline-end: 20px !important;
+            }
+            @include xxl-screen {
+                inset-block-end: 200px;
+            }
+            @include sm-screen {
+                position: static !important;
+                width: 100%;
+            }
+        }
+
+    }
+}
+
+
+
+
+
+.about-four {
+    &-area {
+        & .section-wrapper-frist {
+            @include lg-screen {
+                margin-block-end: 0;
+            } 
+        }
+    }
+    &-top-title {
+        text-indent: 34000px;
+        margin-inline-end: -80px;
+        @include xxxxxl-screen {
+            text-indent: 250px;
+        }
+        @include xxxxl-screen {
+            text-indent: 130px;
+            font-size: 9rem;
+        }
+        @include xl-screen {
+            text-indent: 70px;
+            font-size: 8rem;
+        }
+        @include lg-screen {
+            font-size: 6rem;
+        }
+        @include md-screen {
+            font-size: 4rem;
+            text-indent: 0;
+        }
+        @include msm-screen {
+            font-size: 2.9rem;
+        }
+        @include xsm-screen {
+            font-size: 2.1rem;
+        }
+    }
+    &-shape {
+        inset-block-start: 160px;
+        & svg path {
+            stroke-dasharray: var(--pathLength);
+            stroke-dashoffset: var(--pathLength);
+        }
+    }
+    &-thumb {
+        @include lg-screen {
+            margin-block-start: var(--size-12);
+            margin-block-end: 40px;
+        }
+    }
+    &-content {
+        & div {
+            @include lg-screen {
+                margin-block-end: var(--size-10);
+            }
+        }
+    }
+}
+
+
+
+
+
+

@@ -1,0 +1,98 @@
+/* width Css Class start */
+@each $property, $value in $spaces {
+  .tw-w-#{$property} {
+    width: $value;
+  }
+}
+@each $property, $value in $spaces {
+  .tw-mw-#{$property} {
+    max-width: $value;
+  }
+}
+
+.min-w-max {
+  min-width: max-content;
+}
+
+.tw-w {
+  &-px {
+    width: 1px;
+  }
+  &-194-px {
+    width: 194px;
+  }
+  &-207-px {
+    width: 207px;
+  }
+  &-232-px {
+    width: 232.667px;
+  }
+  &-300-px {
+    width: 300px;
+  }
+  &-244-px {
+    width: 244px;
+  }
+  &-300-px {
+    width: 300px;
+  }
+  &-320-px {
+    width: 320px;
+  }
+  &-330-px {
+    width: 330px;
+  }
+  &-350-px {
+    width: 350px;
+  }
+  &-365-px {
+    width: 365px;
+  }
+  &-410-px {
+    width: 410px;
+  }
+  &-400-px {
+    width: 400px;
+  }
+  &-435-px {
+    width: 435px;
+  }
+  &-480-px {
+    width: 480px;
+  }
+  &-510-px {
+    width: 510px;
+  }
+  &-520-px {
+    width: 520px;
+  }
+  &-528-px {
+    width: 528px;
+  }
+  &-550-px {
+    width: 550px;
+  }
+  &-620-px {
+    max-width: 620px;
+    width: 620px;
+  }
+  &-660-px {
+    width: 660px;
+  }
+  &-680-px {
+    width: 680px;
+  }
+  &-704-px {
+    width: 704px;
+  }
+  &-835-px {
+    width: 835px;
+  }
+  &-1594-px {
+    width: 1594px;
+  }
+  &-w-max {
+    width: max-content;
+  }
+}
+/* width Css Class End */

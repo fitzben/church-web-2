@@ -1,0 +1,123 @@
+.history {
+    &-area {
+        & .section-wrapper-second {
+            margin-block-start: -24px;
+        }
+    }
+    &-thumb {
+        &-1 {
+           margin-block-start: -238px;
+           @include xl-screen {
+               margin-block-start: -30px;
+           }
+           @include lg-screen {
+               margin-block-start: 0;
+               width: 100%;
+           }
+           & img {
+                @include xxl-screen {
+                    max-width: 316px;
+                }
+                @include lg-screen {
+                    max-width: 100%;
+                    width: 100%;
+                }
+           }
+        }
+        &-2 {
+            margin-block-start: -100px;
+            @include lg-screen {
+                margin-block-start: 0;
+                width: 100%;
+            }
+            @include sm-screen {
+                margin-block-start: 0;
+            }
+            & img {
+                @include lg-screen {
+                    width: 100%;
+                }  
+            }
+        }
+    }
+    &-wrap {
+        background: #f8f1e6;
+        max-width: 424px;
+        width: 424px;
+        @include xl-screen {
+            height: 100%;
+        }
+        @include md-screen {
+            max-width: 100%;
+            width: 100%;
+            display: flex;
+        }
+
+
+    }
+    &-item {
+        border-bottom: 1px solid hsl(var(--white));
+        padding: 20px 39px 19px;
+        @include xxl-screen {
+            padding: 20px 20px 19px
+        }
+        @include lg-screen {
+            flex-wrap: wrap;
+            gap: 0;
+        }
+        &:last-child {
+            border: none;
+        }
+    }
+    &-title {
+        @include xl-screen {
+            font-size: 3rem;
+        }
+        & span {
+            font-family: var(--heading-font) !important;
+        }
+    }
+    &-paragraph {
+        @include xl-screen {
+	        font-size: 1rem;
+        }
+    }
+    &-circle {
+        width: 180px;
+        height: 180px;
+        inset-block-start: 17%;
+        inset-inline-end: 15%;
+        @include xl-screen {
+            inset-block-start: 10%;
+            inset-inline-end: 6%;
+        }
+        @include lg-screen {
+            inset-inline-end: 2%;
+        }
+        @include md-screen {
+            inset-block-start: 4%;
+        }
+        @include msm-screen {
+            display: none;
+        }
+        &-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 125px;
+            height: 125px;
+            line-height: 1;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+        }
+    }
+    &-rotate {
+        &-content {
+             animation: rotateImg 10s infinite linear;
+        }
+    }
+}
+

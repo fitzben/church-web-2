@@ -1,0 +1,31 @@
+.support-four {
+    &-form {
+        max-width: 648px;
+        width: 100%;
+        margin-inline-start: auto;
+        margin-block-start: 0;
+        background: #f8f1e6 !important;
+        @include md-screen {
+            max-width: 692px;
+            margin-block-start: 30px;
+        }
+    }
+    &-thumb {
+        inset-inline-start: 15%;
+        animation: bounce-x 3.5s infinite;
+        @include xl-screen {
+            inset-inline-start: -3%;
+        }
+    }
+    &-title {
+        @include xl-screen {
+            font-size: 2.125rem;
+        }
+    }
+    &-content {
+        @include xl-screen {
+            margin-block-end: var(--size-6);
+        }
+    }
+}
+

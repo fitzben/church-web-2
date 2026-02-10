@@ -1,0 +1,297 @@
+/* ========================== Button Css Start =============== */
+
+
+.tw-hover-btn {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    &-circle-dot {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translate(0, -50%);
+        width: 0;
+        height: 0;
+        transition: all 0.6s ease-out;
+        line-height: 20px;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        z-index: -1;
+    }
+    &:hover {
+      & .tw-hover-btn-circle-dot {
+          width: 520px;
+          height: 520px;
+      }
+    }
+}
+
+
+
+
+
+
+
+
+
+.tw-btn {
+     &-circle{
+          width: 140px;
+          height: 140px;
+          line-height: 1;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          background: transparent;
+          border: 1px solid rgba(13, 26, 38, 0.1);
+          border-radius: 50%;
+          position: relative;
+          overflow: hidden;
+            & .tw-btn-circle-icon {
+                    text-align: center;
+                    transition: 0.4s;
+            }
+            & .tw-hover-btn-wrapper {
+                display: inline-block;
+            }
+            & .tw-btn-circle-dot {
+                position: absolute;
+                left: 42px;
+                bottom: -15px;
+                width: 20px;
+                height: 20px;
+                transition: all .6s;
+                border-radius: 50%;
+                background-color: hsl(var(--heading-color));
+                transform: translate(-50%, -50%);
+                z-index: -1;
+            }
+            &:hover{
+                & .tw-btn-circle {
+                    &-dot {
+                        width: 420px;
+                        height: 420px;
+                    }
+                    &-icon {
+                        color: hsl(var(--white)) !important;
+                    }
+                }
+                & span {
+                    color: hsl(var(--white)) !important;
+                }
+            }
+      }
+      &-circle-icon img {
+        transition: .4s;
+      }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// .button__label {
+//     position: relative;
+//     text-align: center;
+//     transition: color 0.05s cubic-bezier(0.645, 0.045, 0.355, 1);
+// }
+// .button--stroke {
+//     &:hover {
+//         color: #0e100f;
+//     }
+//     &::after {
+//         content: "";
+//         position: absolute;
+//         top: 0;
+//         left: 0;
+//         right: 0;
+//         bottom: 0;
+//         border: 0.125rem solid #fffce1;
+//         border-radius: inherit;
+//         pointer-events: none;
+//     }
+//     .button__flair {
+//         transform: scale(0);
+//         transform-origin: 0 0;
+//     }
+//     .button__label {
+//         transition: color 0.15s cubic-bezier(0.645, 0.045, 0.355, 1);
+//     }
+// }
+
+// .button__flair {
+//     position: absolute;
+//     top: 0;
+//     left: 0;
+//     right: 0;
+//     bottom: 0;
+//     pointer-events: none;
+//     &::before {
+//         content: "";
+//         position: absolute;
+//         top: 0;
+//         left: 0;
+//         width: 200%;
+//         aspect-ratio: 1/1;
+//         background-color: #fffce1;
+//         border-radius: 50%;
+//         transform: translate(-50%, -50%);
+//         pointer-events: none;
+//     }
+// }
+
+// .btn {
+//     border: 0;
+//     color: hsl(var(--white));
+//     line-height: 1;
+//     padding: 18px 32px;
+//     position: relative;
+//     overflow: hidden;
+//     border-radius: 6px;
+//     z-index: 1;
+//     transition: .2s linear;
+//     &:hover, &:focus, &:focus-visible {
+//         box-shadow: none !important;
+//     }
+//     // ============= Different Color Button Start ==================
+//     &-main {
+//         background-color: var(--main-600) !important;
+//         color: hsl(var(--white)) !important;
+//         &.button--stroke {
+//             &::after {
+//                 border-color: transparent;
+//             }
+//         }
+    
+//     }
+// }
+
+// .hover-style {
+//     &-one {
+//         &:hover, &:active {
+//             background-color: var(--main-600);
+//             &.button--stroke {
+//                 &::after {
+//                     border-color: transparent;
+//                 }
+//             }
+//         }
+//         .button__flair {
+//             &::before {
+//                 background-color: var(--main-two-600);
+//             }
+//         }
+//     }
+//     &-two {
+//         &:hover, &:active {
+//             color: var(--main-two-600) !important;
+//             &.button--stroke {
+//                 &::after {
+//                     border-color: transparent;
+//                 }
+//             }
+//         }
+//         .button__flair {
+//             &::before {
+//                 background-color: hsl(var(--white));
+//             }
+//         }
+//     }
+// }
+
+
+// .tw-primary-btn {
+//     padding: 7.5px 7.5px 7.5px 7.5px;
+// 	.btn_inner {
+//         padding: 14px 65px 14px 37px;
+// 		&::before {
+//             content: "";
+//             position: absolute;
+//             z-index: 0;
+//             top: 0;
+//             right: 0;
+//             width: 44px;
+//             height: 100%;
+//             background-color: hsl(var(--white));
+//             border-radius: 50px;
+//             transition: all 0.3s ease-in-out 0s;
+// 		}
+// 		.btn_icon {
+//             min-width: 44px;
+//             transform: rotate(-45deg);
+// 			> span {
+// 				i {
+// 					&:first-child,
+// 					&:last-child {
+// 						transition: all 0.4s ease-in-out 0s;
+// 					}
+// 				}
+// 				i:last-child {
+// 					position: absolute;
+// 					transform: translatex(-150%);
+// 				}
+// 			}
+// 		}
+// 		.btn_text {
+//             text-shadow: 0 23px 0 currentColor;
+// 			> span {
+// 				backface-visibility: hidden;
+// 				transform: translateY(0);
+// 			}
+// 		}
+// 	}
+// 	&:hover {
+// 		.btn_inner {
+// 			&::before {
+// 				width: 100%;
+// 				clip-path: polygon(0 0, 100% 0%, 100% 100%, 0% 100%);
+// 			}
+// 			.btn_icon {
+// 				i:first-child {
+// 					transform: translateX(150%);
+// 				}
+// 				i:last-child {
+// 					transform: translateX(0);
+// 				}
+// 			}
+// 			.btn_text {
+// 				color: hsl(var(--black)) !important;
+// 				> span {
+// 					transform: translateY(-24px);
+// 				}
+// 			}
+// 		}
+// 	}
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================== Button Css End =================== */
