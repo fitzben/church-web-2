@@ -1,0 +1,306 @@
+.contact {
+    &-thumb {
+        margin-inline-start: -145px;
+        @include lg-screen {
+            margin-inline-start: 0;
+            margin-block-end: 30px;
+        }
+        & img {
+            @include lg-screen {
+                width: 100%;
+                height: 500px !important;
+                object-fit: cover;
+            }
+        }
+    }
+    &-form {
+        background: #F8F1E6;
+        @include msm-screen {
+            padding-inline: 20px;
+        }
+        & input {
+            &::placeholder {
+                color: #868681 !important;
+            }
+        }
+    }
+}
+.single_amount {
+    background: hsl(var(--white));
+    padding: 10px 24px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #012549;
+    font-weight: 600;
+}
+.single_amount_wrapper .single_amount.active {
+	background: var(--main-600);
+	color: hsl(var(--white));
+}
+
+.contact-form {
+  .tw-hover-btn  {
+    transition: all .4s ease-in-out;
+    
+    .tw-hover-btn-circle-dot  {
+        display: none;
+    }
+   
+   &:hover {
+        background-color: #000 !important;
+   }
+  }
+}
+.amount_wrapper {
+    margin-block-end: 20px;
+}
+.single_amount_wrapper {
+    @include sm-screen {
+        flex-wrap: wrap;
+    }
+}
+.amount_wrapper input {
+    border: none;
+    padding: 10px 70px;
+    font-size: 16px;
+    color: #868681;
+    font-weight: 600;
+    background: hsl(var(--white));
+    font-family: var(--body-font);
+    &:focus {
+        border: 1px solid var(--main-600) !important;
+        outline: 0;
+    }
+    &::placeholder {
+        color: #868681 !important;
+    }
+}
+.amount_dolar {
+    background: #F8F1E6;
+}
+.contact-donation-list ul {
+    & li {
+        cursor: pointer;
+        & span {
+            width: 6px;
+            height: 6px;
+            background: #D8DDE1;
+            line-height: 1;
+            border-radius: 50%;
+            margin-inline-end: 8px;
+            display: inline-flex;
+            transition: .3s;
+            transform: translateY(-2px);
+            &::before {
+                content: "";
+                position: absolute;
+                width: 14px;
+                height: 14px;
+                inset-block-start: 50%;
+                inset-inline-start: 50%;
+                transform: translate(-50%, -50%);
+                border: 1px solid #d8dde1;
+                border-radius: 50%;
+                transition: .3s;
+            }
+        }
+        &:hover {
+            & span {
+                background: var(--main-600);
+                &::before {
+                    border: 1px solid var(--main-600);
+                }
+            }  
+        }
+        &.active {
+            & span {
+                background: var(--main-600);
+                &::before {
+                    border: 1px solid var(--main-600);
+                }
+            }  
+        }
+    }
+}
+
+
+
+
+.contact-two {
+    &-area {
+        background: #F8F1E6;
+        & .section-two-title {
+            @include lg-screen {
+                max-width: 740px;
+            }
+        }
+    }
+    &-left {
+        @include xl-screen {
+            padding-block: var(--size-21);
+        }
+        @include sm-screen {
+            margin-block-end: 30px;
+        }
+    }
+    &-right {
+        background: rgba(237, 90, 47, 0.15);
+    }
+    &-form {
+        @include msm-screen {
+            padding-inline: 20px;
+        }
+    }
+}
+
+
+
+.contact-three {
+    &-area {
+        background: #F8F1E6;
+    }
+    &-wrap {
+        border: 1px solid rgba(13, 26, 38, 0.1);
+    }
+    &-item {
+        border-right: 1px solid rgba(13, 26, 38, 0.1);
+        padding: 20px 62px;
+        border-bottom: 1px solid rgba(13, 26, 38, 0.1);
+        @include xl-screen {
+            padding: 20px 36px;
+        }
+        @include lg-screen {
+            padding: 10px 30px;
+        }
+        @include md-screen {
+            padding: 10px 72px;
+        }
+        @include sm-screen {
+            padding: 10px 40px;
+        }
+        @include msm-screen {
+            padding: 10px 22px;
+        }
+        @include xsm-screen {
+           padding: 10px 15px;
+        }
+        &:last-child {
+            border-right: none;
+        }
+    }
+    &-secure {
+        & span {
+            transform: translateY(2px);
+        }
+    }
+    &-bg {
+        margin-block-start: -175px;
+    }
+}
+
+
+
+.contact-four {
+    &-left {
+        background: #f8f1e6;
+        max-width: 675px;
+        width: 100%;
+        @include xxl-screen {
+            max-width: 100%;
+            width: 100%;
+            margin-inline-start: 0;
+        }
+        @include xl-screen {
+            max-width: 900px;
+            margin-inline-start: 0;
+        }
+        @include lg-screen {
+            max-width: 100%;
+            margin-block-end: 30px;
+        }
+    }
+    &-bg {
+        width: 55%;
+        border-radius: 10px 0 0 10px;
+        @include xxxxxl-screen {
+            width: 52%;
+        }
+        @include xxxxl-screen {
+            width: 43%;
+        }
+        @include xxl-screen {
+            width: 49%;
+        }
+        @include lg-screen {
+            width: 100%;
+            position: static !important;
+            border-radius: 10px;
+        }
+
+    }
+}
+
+
+
+
+
+.contact-ip {
+    &-area {
+        background: #f8f1e6;
+    }
+    &-wrapper {
+        border: 1px solid rgba(13, 26, 38, 0.1);
+        @include xl-screen {
+            padding-inline: var(--size-8);
+        }
+        @include md-screen {
+            padding-inline: var(--size-5);
+        }
+        &:hover {
+            & .contact-ip {
+                &-icon {
+                    & a {
+                        background: var(--main-600);
+                    }
+                    & img {
+                        filter: brightness(0) invert(1);
+                    }
+                }
+            }
+        }
+    }
+    &-icon {
+        & > a {
+            background: #f7e2d4;
+        }
+    }
+    &-form {
+        @include lg-screen {
+            margin-block-end: 50px;
+        }
+
+        & input {
+            border: 1px solid rgba(88, 109, 145, 0.1);
+        }
+        & textarea {
+            border: 1px solid rgba(88, 109, 145, 0.1);
+        }
+    }
+    &-map {
+        & iframe {
+            width: 100%;
+            height: 576px;
+            border-radius: 10px;
+        }
+    }
+}
+
+
+.testimonial-two-arrow-new {
+    margin-left: 90px;
+
+    @media screen and (max-width: 1399px) {
+        margin-left: 0;
+    }
+}

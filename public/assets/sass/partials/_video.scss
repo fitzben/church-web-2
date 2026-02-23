@@ -1,0 +1,49 @@
+.video-four {
+    &-title {
+        line-height: 40%;
+        @include xxl-screen {
+            width: 770px;
+        }
+        @include sm-screen {
+            font-size: 6rem;
+        }
+        @include msm-screen {
+            font-size: 4rem;
+            gap: var(--size-8);
+        }
+    }
+    &-btn {
+        border-radius: 50%;
+        @include lg-screen {
+            height: 6.25rem;
+            width: 6.25rem;
+            font-size: 1.75rem;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            width: 70%;
+            height: 70%;
+            inset-block-start: 50%;
+            inset-inline-start: 50%;
+            background-color: rgba(255, 255, 255, 0.471);
+            animation: borderanimate2 2s linear infinite;
+            z-index: -1;
+            border-radius: 50%;
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            width: 90%;
+            height: 90%;
+            inset-block-start: 50%;
+            inset-inline-start: 50%;
+            transform: scale(1.5);
+            border: 1px solid rgba(255, 255, 255, 0.471);
+            animation: borderanimate2 2s linear infinite;
+            border-radius: 50%;
+        }
+    }
+}
+
+

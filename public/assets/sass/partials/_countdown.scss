@@ -1,0 +1,89 @@
+.countdown {
+  &-wrapper {
+      & ul {
+        display: flex;
+        justify-content: space-between;
+        & li {
+            display: inline-block;
+            font-size: 18px;
+            list-style-type: none;
+            padding: 1em;
+            text-transform: capitalize;
+            text-align: center;
+            max-width: 280px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            font-family: var(--body-font);
+            font-weight: 700;
+            color: #666;
+            @include msm-screen {
+              font-size: 15px;
+            }
+            @include xsm-screen {
+              font-size: 13px;
+            }
+            &::before {
+              content: ":";
+              position: absolute;
+              inset-block-start: 45%;
+              inset-inline-end: -55px;
+              font-size: 100px;
+              color: #0d1a26;
+              transform: translateY(-50%);
+              @include xl-screen {
+                inset-inline-end: -22px;
+              }
+              @include md-screen {
+                inset-inline-end: -20px;
+                inset-block-start: 40%;
+              }
+              @include sm-screen {
+                inset-inline-end: -15px;
+                inset-block-start: 36%;
+              }
+              @include msm-screen {
+                  inset-inline-end: -8px;
+                  inset-block-start: 39%;
+                  font-size: 40px;
+              }
+            }
+            &:last-child {
+              &::before {
+                display: none;
+              }
+            }
+            & span {
+              display: block;
+              font-weight: 600;
+              font-size: 220px;
+              text-transform: uppercase;
+              text-align: center;
+              color: #0d1a26;
+              font-family: var(--heading-font);
+              line-height: 1;
+              white-space: nowrap;
+              @include lg-screen {
+                font-size: 200px;
+              }
+              @include lg-screen {
+                font-size: 210px;
+              }
+              @include md-screen {
+                font-size: 130px;
+              }
+              @include sm-screen {
+                font-size: 100px;
+              }
+              @include msm-screen {
+                font-size: 66px;
+              }
+
+            }
+        }
+      }
+  }
+}
+
+
+

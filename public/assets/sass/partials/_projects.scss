@@ -1,0 +1,114 @@
+
+.project-three {
+    &-area {
+        & .row {
+            @include lg-screen {
+                padding-block-end: var(--size-14);
+            }
+
+        }
+    }
+    &-wrapper {
+        &.two {
+            margin-block-start: -200px;
+            @include lg-screen {
+                margin-block-start: 0;
+            }
+        }
+        &.five {
+            margin-block-start: -200px;
+            @include lg-screen {
+                margin-block-start: 0;
+            }
+        }
+        &:hover {
+            & .project-three {
+                &-button {
+                    inset-block-start: 50%;
+                    opacity: 1;
+                    visibility: visible;
+                }
+            }  
+        }
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 2.125rem;
+        }
+    }
+    &-button {
+        position: absolute;
+        inset-block-start: 70%;
+        inset-inline-start: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 0;
+        visibility: hidden;
+        transition: .4s ease-in-out;
+    }
+    &-title {
+        border-bottom: 1px solid rgba(13, 26, 38, 0.1);
+        padding-block-end: 26px;
+        margin-block-end: 26px;
+    }
+    &-bottom-button {
+        max-width: 140px;
+        width: 140px;
+        margin: auto;
+        margin-block-start: -170px;
+        @include lg-screen {
+            margin-block-start: 0;
+        }
+
+    }
+}
+
+
+
+.project-four {
+    &-area {
+        background: #f8f1e6;
+        padding-block: 230px 90px;
+        margin-block-start: -90px;
+    }
+    &-wrapper {
+        &:hover {
+            & .project-four {
+                &-button {
+                    inset-block-start: 50%; 
+                    opacity: 1;
+                    visibility: visible;
+                }
+                &-thumb {
+                    &::before {
+                        opacity: 1;
+                        visibility: visible;
+                    }
+                }
+            }
+
+        }
+    }
+    &-thumb {
+        &::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            inset-block-start: 0;
+            inset-inline-start: 0;
+            background: rgba(13, 26, 38, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transition: .4s ease-in-out;
+            border-radius: 0.75rem;
+        }
+    }
+    &-button {
+        inset-block-start: 65%;
+        inset-inline-start: 50%;
+        transform: translate(-50%, -50%);
+        transition: .4s ease-in-out;
+        opacity: 0;
+        visibility: hidden;
+    }
+}

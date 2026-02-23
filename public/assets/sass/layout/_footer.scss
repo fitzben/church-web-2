@@ -1,0 +1,281 @@
+.footer {
+    background: #0e1a26;
+    padding-block: 100px 0px;
+    &-top-wrapper {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        padding-block-end: 100px;
+        @include md-screen {
+            row-gap: 30px;
+            flex-wrap: wrap;
+        } 
+    }
+    &-col {
+        &-1 {
+            &::before {
+                content: "";
+                position: absolute;
+                width: 1px;
+                height: 100%;
+                inset-block-start: 0;
+                inset-inline-end: 0;
+                background: rgba(255, 255, 255, 0.15);
+                @include lg-screen {
+                    display: none;
+                } 
+            }
+        }
+        &-2 {
+            margin-inline-start: 40px;
+            @include lg-screen {
+                margin-inline-start: 0;
+            } 
+            &::before {
+                content: "";
+                position: absolute;
+                width: 1px;
+                height: 100%;
+                inset-block-start: 0;
+                inset-inline-end: 75px;
+                background: rgba(255, 255, 255, 0.15);
+                @include lg-screen {
+                    display: none;
+                } 
+            }
+        }
+        &-3 {
+            &::before {
+                content: "";
+                position: absolute;
+                width: 1px;
+                height: 100%;
+                inset-block-start: 0;
+                inset-inline-end: 115px;
+                background: rgba(255, 255, 255, 0.15);
+                @include lg-screen {
+                    display: none;
+                } 
+            }
+        }
+        &-4 {
+            margin-inline-start: -37px;
+            @include lg-screen {
+                margin-inline-start: 0;
+            }
+        }
+    }
+    &-form {
+        & input {
+            padding-inline-end: 180px;
+            @include lg-screen {
+                padding-inline-end: 130px;
+            } 
+            &::placeholder {
+                color: hsl(var(--white));
+            }
+        }
+    }
+    &-center-padding {
+        padding-block: 30px 100px;
+        @include sm-screen {
+            padding-block: 30px 50px;
+        } 
+
+    }
+    &-social {
+        & li {
+            & a {
+                border: 1px solid rgba(255, 255, 255, 0.3);
+            }
+        }
+    }
+    &-shape {
+        &-2 {
+            inset-block-end: -59px;
+            animation: bounce-x 3.5s infinite;
+        }
+    }
+    &-bottom {
+        background: #112231;
+    }
+    &-form {
+        max-width: 646px;
+        width: 646px;
+        @include lg-screen {
+            max-width: 530px;
+        } 
+        @include msm-screen {
+            max-width: 390px;
+        } 
+        @include xsm-screen {
+            max-width: 350px;
+        } 
+        & input {
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    }
+    &-form-button {
+        & button span {
+            @include msm-screen {
+                padding-inline: var(--size-5);
+            } 
+        }
+    }
+    &-copyright-wrapper {
+        @include sm-screen {
+            justify-content: center !important;
+        }   
+    }
+    &-border-bottom {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+}
+
+
+.footer-two {
+    &-input {
+        border: none !important;
+        border-bottom: 1px solid hsl(var(--white)) !important;
+        &::placeholder {
+            color: hsl(var(--white)) !important; 
+        }
+    }
+    &-button {
+        position: absolute;
+        inset-block-start: 50%;
+        inset-inline-end: 0;
+        transform: translateY(-50%);
+    }
+    &-col {
+        &-1 {
+            max-width: 347px;
+            width: 100%;
+            &::before {
+                inset-inline-end: -33px;
+            }
+        }
+        &-2 {
+            &::before {
+                inset-inline-end: -20px;
+            }
+        }
+        &-3 {
+            @include lg-screen {
+                margin-inline-start: 0;
+            } 
+            &::before {
+                inset-inline-end: 20px;
+            }
+        }
+        &-4 {
+            margin-inline-start: 54px;
+            @include xl-screen {
+                margin-inline-start: 0;
+            } 
+        }
+    }
+}
+
+
+
+
+.footer-three {
+    &-shape-2 {
+        inset-block-end: 60px;
+        inset-inline-end: 105px;
+        animation: bounce-x 3.5s infinite;
+    }
+}
+
+
+
+
+
+.footer-four {
+    &-col {
+        &-1 {
+            margin-inline-end: 80px;
+            @include xl-screen {
+                margin-inline-end: 0;
+            }
+            @include lg-screen {
+                margin-inline-start: 0;
+            }
+            & .footer-two-input {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+                &:focus {
+                    border-color: var(--main-600) !important;
+                }
+            }
+        }
+        &-2 {
+            @include lg-screen {
+                margin-inline-start: 0;
+            }
+        }
+        &-3 {
+            @include xl-screen {
+                margin-inline-start: var(--size-10);
+            }
+            @include lg-screen {
+                margin-inline-start: 0;
+            }
+        }
+        &-4 {
+            @include xl-screen {
+                margin-inline-start: 0;
+            }
+        }
+    }
+    &-circle {
+        @include xl-screen {
+            margin-inline-end: 0;
+        }
+        & .history-rotate-content {
+            filter: brightness(0) invert(1);
+        }
+        & .history-circle-button {
+            width: 40px;
+            height: 40px;
+        }
+    }
+    &-social {
+        &-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            padding-block-end: 8px;
+            margin-block-end: 8px;
+            &:first-child {
+                border-top: 1px solid rgba(255, 255, 255, .15);
+                padding-block-start: 8px;
+            }
+        }
+        &-link {
+            border: 1px solid rgba(255, 255, 255, .15);
+        }
+    }
+    &-title {
+        font-size: 288px;
+        line-height: 1;
+        @include xxxxl-screen {
+            font-size: 274px;
+        }
+        @include xxl-screen {
+            font-size: 236px;
+        }
+        @include xl-screen {
+            font-size: 203px;
+        }
+        @include sm-screen {
+            font-size: 192px;
+        }
+        @include msm-screen {
+            font-size: 140px;
+        }
+        @include xsm-screen {
+            font-size: 123px;
+        }
+
+    }
+}
+
+
+

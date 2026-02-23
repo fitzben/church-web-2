@@ -1,0 +1,153 @@
+.event {
+    &-area {
+        background: #F8F1E6;
+    }
+    &-single {
+        border-bottom: 1px solid hsl(var(--white));
+        padding-block: 40px 17px;
+        &:first-child {
+            border-top: 1px solid hsl(var(--white));
+        }
+        &:hover {
+            & .event {
+                &-date {
+                    color: var(--main-600);
+                }
+                &-title {
+                    color: var(--main-600);
+                }
+                &-btn {
+                    background: var(--main-600) !important;
+                }
+            }
+        }
+    }
+    &-item {
+        @include lg-screen {
+        	flex-wrap: wrap;
+        }
+        @include sm-screen {
+        	flex-wrap: wrap;
+            row-gap: 30px;
+        }
+    }
+    &-date {
+        @include lg-screen {
+            font-size: 4rem;
+        }
+    }
+    &-title {
+        @include lg-screen {
+            font-size: 2rem;
+        }
+    }
+    &-price {
+        @include lg-screen {
+            font-size: 1.5rem;
+        }
+     
+    }
+}
+
+
+
+.event-two {
+    &-area {
+        padding-block-end: 213px;
+    }
+    &-wrapper {
+        @include xl-screen {
+            margin-inline-start: 0;
+        }
+    }
+    &-thumb {
+        & img {
+            @include xl-screen {
+                height: 374px;
+                object-fit: cover;
+            }
+        }
+    }
+    &-date {
+        & h6 {
+            @include lg-screen {
+                font-size: 5.25rem;
+            }
+        }
+    }
+    &-content {
+        @include md-screen {
+            max-width: 560px;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: 120%;
+            height: 106%;
+            inset-block-start: 0;
+            inset-inline-end: 0;
+            background: hsl(var(--white));
+            z-index: -1;
+            @include xxl-screen {
+               	width: 105%;
+            }
+            @include xl-screen {
+                width: 100%;
+            }
+        }
+    }
+    &-title {
+        @include xl-screen {
+            font-size: 2.6rem;
+        }
+        @include lg-screen {
+            font-size: 2.3rem;
+        }
+    }
+    
+}
+
+
+.event-four {
+    &-area {
+        background: #f8f1e6;
+        & .tw-hover-btn-wrapper {
+            @include lg-screen {
+                margin-block-start: 0 !important;
+                margin-block-end: 40px;
+            }
+
+        }
+    }
+    &-wrapper {
+        max-width: 1368px;
+        width: 100%;
+        margin-inline-start: auto;
+    }
+}
+
+
+
+.event-details {
+    &-google-map {
+        text-align: end;
+        @include md-screen {
+            text-align: left;
+        }
+        & iframe {
+            width: 456px;
+            height: 331px;
+            border-radius: 10px;
+            @include md-screen {
+                width: 100%;
+            }
+        }
+    }
+}
+.event-details-address {
+    @include msm-screen {
+        flex-wrap: wrap;
+	    row-gap: 10px;
+    }
+}

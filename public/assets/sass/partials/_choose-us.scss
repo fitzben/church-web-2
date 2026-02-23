@@ -1,0 +1,71 @@
+.choose-us {
+    &-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        gap: 20px;
+        @include xl-screen {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        @include lg-screen {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        @include md-screen {
+            grid-template-columns: 1fr 1fr;
+        }
+        @include sm-screen {
+            grid-template-columns: 1fr;
+        }
+
+    }
+    &-item {
+        max-width: 384px !important;
+        width: 100%;
+        background: #F8F1E6;
+        padding: 20px;
+        @include sm-screen {
+            max-width: 100% !important;
+        }
+
+        &:hover {
+            & .choose-us-button {
+                inset-inline-start: 10px;
+            }
+        }
+    }
+    &-thumb > a > img {
+        @include sm-screen {
+            width: 100% !important;
+        }
+    }
+    &-button {
+        inset-inline-start: -100px;
+        inset-block-start: 10px;
+        transition: all .5s ease-in-out;
+    }
+    &-btn {
+        background: #f8f1e6;
+        &:hover {
+            background: var(--main-600);
+            & img {
+                filter: brightness(0) invert(1);
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+.sermon-ip {
+    &-item {
+        width: 100%;
+        max-width: 100% !important;
+        & .choose-us-thumb > a > img {
+            height: 375px;
+            object-fit: cover;
+        }
+    }
+}

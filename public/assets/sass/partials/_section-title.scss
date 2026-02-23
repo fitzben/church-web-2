@@ -1,0 +1,92 @@
+.section {
+    &-subtitle {
+        border: 1px solid rgba(4, 27, 52, 0.1);
+        border-radius: 30px;
+        padding: 5px 25px 5px 36px;
+        display: inline-block;
+        & span {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            inset-block-start: 50%;
+            inset-inline-start: 16px;
+            transform: translateY(-50%);
+            background: var(--main-600);
+            border-radius: 50%;
+            &::before {
+                position: absolute;
+                content: "";
+                left: 50%;
+                top: 50%;
+                width: 70%;
+                height: 70%;
+                background-color: rgba(237, 90, 47, 0.471);
+                animation: borderanimate2 2s linear infinite;
+                z-index: -1;
+                border-radius: 50%;
+            }
+            &::after {
+                position: absolute;
+                content: "";
+                left: 50%;
+                top: 50%;
+                width: 90%;
+                height: 90%;
+                transform: scale(1.5);
+                border: 1px solid rgba(237, 90, 47, 0.471);
+                animation: borderanimate2 2s linear infinite;
+                border-radius: 50%;
+            }
+        }
+    }
+    &-title {
+        margin-block-start: -22px;
+        line-height: 110%;
+        @include xxl-screen {
+            font-size: 6rem;
+        }
+        @include xl-screen {
+            font-size: 5rem;
+        }
+        @include md-screen {
+            font-size: 4rem;
+        }
+        @include sm-screen {
+            font-size: 3rem;
+        }
+    }
+}
+
+
+
+
+.section-two {
+    &-title {
+        @include xxl-screen {
+            font-size: 5rem;
+        }
+        @include md-screen {
+            font-size: 4.5rem;
+        }
+        @include sm-screen {
+            font-size: 3.3rem;
+        }
+        @include msm-screen {
+            font-size: 3rem;
+        }
+    }
+}
+
+
+
+
+
+
+.text-invert > div {
+     background-size: 200% 100%;
+     background-position-x: 100%;
+     color: transparent;
+     background-clip: text;
+     -webkit-background-clip: text;
+     background-image: linear-gradient(to right, rgb(3, 37, 50) 50%, rgb(4, 27, 52, 0.25) 50%);
+}

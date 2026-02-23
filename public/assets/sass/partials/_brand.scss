@@ -1,0 +1,45 @@
+.brand-two {
+    &-area {
+        background: #F8F1E6;
+        & .section-two-title {
+            @include xl-screen {
+                font-size: 4rem;
+            }
+            @include msm-screen {
+                font-size: 3.4rem;
+            }
+        }
+    }
+    &-frist {
+        @include lg-screen {
+            flex-wrap: wrap;
+        }
+    }
+    &-item {
+        border: 1px solid rgba(0, 0, 0, 0.1);
+        padding: 35px 58px;
+        max-width: 266px;
+        width: 100%;
+        @include lg-screen {
+            border-right: 1px solid rgba(0, 0, 0, 0.1) !important;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important;
+        }
+        @include sm-screen {
+            max-width: 245px;
+            width: 100%;
+            margin-bottom: 30px;
+        }
+        @include msm-screen {
+            max-width: 100%;
+            text-align: center;
+        }
+    }
+    &-bottom {
+        margin-block-start: -75px;
+        @include lg-screen {
+            margin-block-start: 50px;
+        }
+    }
+}
+
+

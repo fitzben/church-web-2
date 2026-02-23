@@ -1,0 +1,33 @@
+.mission-two {
+    &-area {
+        background: #f8f1e6;
+    }
+    &-shape {
+        inset-block-start: -35px;
+        @include sm-screen {
+            inset-block-start: -20px;
+        }
+        @include xsm-screen {
+            inset-block-start: -16px;
+        }
+    }
+}
+
+
+
+.mission-three {
+    &-area {
+        & .section-wrapper-second {
+            @include sm-screen {
+                margin-block-end: var(--size-4);
+            }
+        }
+        & .tw-hover-btn-wrapper {
+            @include sm-screen {
+                margin-block-end: 50px;
+                margin-block-start: 0 !important;
+            }
+        }
+    }
+}
+
